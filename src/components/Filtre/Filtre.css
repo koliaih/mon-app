@@ -1,0 +1,49 @@
+.filtre-section {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #e8eef5;
+}
+
+.filtre-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.filtre-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.95rem;
+}
+
+.filtre-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.filtre-btn {
+  padding: 0.5rem 1rem;
+  border: 1px solid #ddd;
+  background: white;
+  color: #333;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.filtre-btn:hover {
+  border-color: #0066cc;
+  background: #f0f5ff;
+}
+
+.filtre-btn.active {
+  background: #0066cc;
+  color: white;
+  border-color: #0066cc;
+}
+
